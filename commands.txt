@@ -1,0 +1,14 @@
+docker pull nginx:latest
+docker images
+
+docker run -d --name nginx-jenila -p 8080:80 nginx:latest
+
+docker inspect nginx-jenila
+docker ps
+
+curl http://localhost:8080
+http:// 13.211.21.154:8080
+
+docker stop nginx-jenila
+docker rm nginx-jenila
+docker ps -a
